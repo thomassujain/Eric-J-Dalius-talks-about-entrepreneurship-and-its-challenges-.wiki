@@ -16,13 +16,15 @@ There are millions of people in this world, but all cannot become an entrepreneu
 •	Prepare to take risks: You cannot play safe every time in a business. Any business involves risk factors, and you should be prepared to handle any threat anytime. 
 
 •	Good network connection: Business involves networking skills as that will help to establish connections to run your business and grow it rapidly. Well connected networks will help the organization to achieve more target goals.
-Types of entrepreneur
+
+## Types of entrepreneur
 Although all entrepreneurs target to run a successful business still, there are different types. Eric J Dalius says that often a person in business does possess business mindset strategies. Along with the vital strategy, capital, labor, hard work is the essential pillar of a company that looks to be profitable. Let us take a close view of some of those: 
 •	Small business entrepreneurship: A person who runs a small business does not seek any large scale profits or large scale funding. They do hire local employees to save labor costs. This entrepreneurship includes local grocery stores, plumbers, and others.
 •	Large company entrepreneurship: These companies do have the capability to take more risk and also to introduce different innovative ideas. The products of the large companies meet up the demands of the market. [EJ Dalius](http://ericjdaliusfoundation.com/) says that many times large companies take up small scale businesses. 
 •	Scalable startup entrepreneurship: Many entrepreneurs start a company with a dream to change the world. As a result, they hire skilled employees suitable for the job and receive funding from the capitalists. Most of these companies are technology-based industries.
-Ways to overcome hurdles
-Great men always say that if you want to start something new and innovative, you should be . Similarly, an entrepreneur will also face different challenges when they start their own business. It is better to know some of them so that the rest of the people can become aware:
+
+## Ways to overcome hurdles
+Great men always say that if you want to start something new and innovative, you should be[read to face challenges and obstacles](https://thekatynews.com/2020/07/20/eric-j-dalius-suggests-the-remedial-measures-for-common-entrepreneurial-challenges/). Similarly, an entrepreneur will also face different challenges when they start their own business. It is better to know some of them so that the rest of the people can become aware:
 •	Always stay positive: This is one of the most important ways to overcome all the problems. Just focus on your goals. When positive-minded people surround you, then the positive vibes will automatically help you achieve your dreams better.
 •	Stick to your goal: There is no harm in dreaming big but do not fly high; instead, stick to your roots. If you do not adhere to your goal, you will tend to go out of the track with your business priorities.
 •	Never lose hope: Business is a bed of roses with lots of thorns. So you will experience profit as well as loss. But whatever happens, never lose your hope and stand up again.
